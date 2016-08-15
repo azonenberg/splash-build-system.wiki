@@ -24,7 +24,7 @@ splashctl's function is to maintain a directed acyclic graph in memory that has 
 
 Exactly one instance of the Splash scheduler must be running in any given deployment. It must be on a server that is accessible to all build servers, but does not need to be reachable from developer workstations.
 
-The scheduling server takes lists of build operations from the build server, then dispatches them to build nodes. Build nodes do not need to have identical configurations; splashsched ensures that build nodes only get jobs which can be compiled using tools and libraries available to them.
+The scheduling server takes lists of build operations from the control server, then dispatches them to build nodes. Build nodes do not need to have identical configurations; splashsched ensures that build nodes only get jobs which can be compiled using tools and libraries available to them.
 
 # Build Server (splashbuild)
 
