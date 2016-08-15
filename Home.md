@@ -6,7 +6,9 @@ The code in this repository isn't even remotely close to usable or functional ye
 
 # High level description
 
-Splash is a build system which allows a _build group_ of one or more developers' workstations to share a _build cluster_ of one or more servers. Design goals/features:
+Splash is a build system which allows a _build group_ of one or more developers' workstations to share a _build cluster_ of one or more servers. In a small-scale system this cluster may consist entirely of the workstations themselves, although in a larger deployment it is assumed that a dedicated cluster of build servers will be used.
+
+Design goals/features:
 
 * Hash-based identification of build artifacts. The hash uniquely identifies an object file, executable, FPGA bitstream, etc by all factors which could cause it to change (compiler version, source/header file contents, target architecture, compiler flags, etc).
 * Minimize duplication of effort. If any user in the build group has compiled a given artifact, a cached copy should be made available immediately to any other user requesting it.
