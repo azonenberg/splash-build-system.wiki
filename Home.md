@@ -6,7 +6,9 @@ The code in this repository isn't even remotely close to usable or functional ye
 
 # High level description
 
-Splash is a build system which allows a _build group_ of one or more developers' workstations to share a _build cluster_ of one or more servers. In a small-scale system this cluster may consist entirely of the workstations themselves, although in a larger deployment it is assumed that a dedicated cluster of build servers will be used.
+Splash is a build system which allows a _build group_ of one or more developers' workstations to share a _build cluster_ of one or more servers.
+
+In a small-scale system this cluster may consist entirely of the workstations themselves (or even a single computer), although in a larger deployment it is likely that a dedicated cluster of build servers will be used.
 
 Design goals/features:
 
