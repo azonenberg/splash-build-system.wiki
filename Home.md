@@ -18,6 +18,7 @@ Design goals/features:
 * Cross-platform/cross-architecture support designed from the start. Every Splashfile specifies which architecture(s) are being targeted, and the toolchain takes care of the dirty work.
 * Compiler/linker flags are abstracted so that developers can specify semantic flags like "use debug info" without worrying about the mess of /options and -options and -o's that their target's compiler requires.
 * Implicit support for unit testing: the results of a given test are simply a build artifact that depends on the test case and code being tested
+* Support for hardware-in-loop unit tests (where different test nodes may have different numbers/types of development boards attached).
 * Integration with some kind of CI dashboard
 
 # Links to stuff
