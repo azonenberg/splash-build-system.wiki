@@ -7,5 +7,4 @@ TODO: How do we handle nocgen BSP files et al?
 The Splash architecture triplets for conventional CPU targets are the same as used by GCC. Several additional architecture triplets were defined for platforms not supported by GCC:
 
 * _generic_: architecture-independent targets (generated documentation, etc)
-* _family-device-package_: FPGA/CPLD targets.
-* * x
+* _family-device-speedgrade_: FPGA/CPLD targets. Example: spartan6-xc6slx25-2
