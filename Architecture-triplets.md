@@ -8,4 +8,4 @@ The Splash architecture triplets for conventional CPU targets are the same as us
 
 * _generic_: architecture-independent targets (generated documentation, etc)
 * _family-device-package_: FPGA/CPLD targets.
-** x
+* * x
