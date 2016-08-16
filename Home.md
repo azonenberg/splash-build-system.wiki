@@ -24,4 +24,5 @@ Design goals/features:
 # Links to stuff
 
 * [[System components]]
+* [[Architecture triplets]]
 * [[Splashfile syntax]]
