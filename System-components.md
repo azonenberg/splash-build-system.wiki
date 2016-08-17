@@ -33,3 +33,18 @@ An instance of the Splash build server must be running on each build node. It mu
 During startup, the build server searches the local filesystem and identifies compilers and toolchains present on the system, then reports them to splashsched.
 
 The build server accepts build commands from splashsched, executes them, then returns the command's result.
+
+# Example dataflow
+
+* Splashctl initializes
+* Splashsched initializes
+* Splashbuild instance starts up on build node
+* Splashbuild enumerates compilers on local machine
+* Splashbuild reports available compilers, number of CPU cores, amount of RAM, etc to splashsched
+* Splashdev instance starts up on developer workstation
+* Splashdev hashes all source files in working copy and sends list of hashes to splashctl
+* Splashctl requests contents of any source files that it doesn't have in the cache
+* Splashctl creates graph nodes for additional source files as needed, creating multiple nodes if a file is compiled by different compilers etc
+* Splashctl creates a "dependency scan" job, requesting a specific compiler, for each source file and pushes it to splashsched for deployment
+* Splashsched finds an available build server and pushes the dependency scan job to it
+* Build server uses the requested compiler to find dependencies for that file
