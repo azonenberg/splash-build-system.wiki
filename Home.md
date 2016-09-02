@@ -25,4 +25,4 @@ Design goals/features:
 
 * [[System components]]
 * [[Architecture triplets]]
-* [[Splashfile syntax]]
+* [[Build script syntax]]
