@@ -26,7 +26,7 @@ The configuration node MAY contain the following nodes:
 
 ## toolchain (required)
 
-This node specifies the [[name of the toolchain|Toolchain names]] being configured.
+This node specifies the [[name of the toolchain|Toolchain names]] being configured. It is illegal to have more than one recursive_config or file_config node for the same toolchain in the same build script, however multiple nodes each configuring separate toolchains are allowed.
 
 Example:
 
