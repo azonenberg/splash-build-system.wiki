@@ -20,6 +20,6 @@ The configuration node MAY contain the following nodes:
 
 ## toolchain (required)
 
-This node specifies the [[Toolchain names|name of the toolchain]]
+This node specifies the [[name of the toolchain|Toolchain names]]
 
 # Target Block
