@@ -46,8 +46,28 @@ Example:
 
 This node contains a list of [[build flags|Build-flags]] which apply to all configurations.
 
+Example:
+
+    flags:
+        - warning/max
+        - debug/gdb
+        - dialect/c++11
+
+
 ## configurations (optional)
 
-This node contains one or more children 
+This node contains one or more child nodes specifying flags for different configurations for the build (example: debug vs release use different levels of optimizations).
+
+If a configuration from the parent scope is not specified in a child script, the flags for that configuration are inherited unchanged.
+
+Note that the configuration-specific flags are appended to the project-wide flags; the "global" flag imports the _configuration-specific flags_ from the _parent scope_. There is no way to prevent a particular configuration from inheriting the project-wide flags from the current scope.
+
+Example:
+
+    configurations:
+        debug:
+            - optimize/none
+        release:
+            - optimize/speed
 
 # Target Block
