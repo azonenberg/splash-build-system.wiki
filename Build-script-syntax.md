@@ -34,7 +34,7 @@ Example:
 
 ## arches (optional)
 
-This node contains a list of [[architecture triplets|Architecture-triplets]] to build the target for.
+This node contains a list of [[architecture triplets|Architecture-triplets]] to build targets for.
 
 Example:
 
@@ -56,7 +56,7 @@ Example:
 
 ## configurations (optional)
 
-This node contains one or more child nodes specifying flags for different configurations for the build (example: debug vs release use different levels of optimizations).
+This node contains one or more child nodes specifying [[build flags|Build-flags]] for different configurations of the build (example: debug vs release use different levels of optimizations).
 
 If a configuration from the parent scope is not specified in a child script, the flags for that configuration are inherited unchanged.
 
@@ -71,3 +71,61 @@ Example:
             - optimize/speed
 
 # Target Block
+
+The target block contains one or more target nodes. The name of the node is used as the base name for the target's output; the file extension (if any) is defined by the toolchain and architecture being targeted.
+
+Each target node MAY contain one or more of the following nodes:
+
+## toolchain (required)
+
+This node specifies the [[name of the toolchain|Toolchain names]] used to build the target.
+
+TODO: add ability to override toolchain per architecture for some weird reason?
+
+Example:
+
+    toolchain:     cpp/generic
+
+## type (optional)
+
+This node specifies the type of output file being requested.
+
+Legal values:
+* exe (default for CPU-based architectures)
+* lib/shared
+* lib/static
+
+TODO: Define types for FPGAs etc
+
+## arches (optional)
+
+This node contains a list of [[architecture triplets|Architecture-triplets]] to build the target for.
+
+Example:
+
+    arches:
+        - global
+        - i386-linux-gnu
+
+## sources (required)
+
+This node contains a list of source files to compile in order to produce the requested output.
+
+Example:
+
+    sources:
+        - main.cpp
+
+## flags (optional):
+
+This node contains a list of [[build flags|Build-flags]] which apply to all configurations of the target.
+
+Example:
+
+    flags:
+        - global
+        - optimize/size
+
+## TODO
+
+Decide if we should allow configuration-specific flags per target
