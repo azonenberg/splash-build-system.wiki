@@ -28,16 +28,26 @@ The configuration node MAY contain the following nodes:
 
 This node specifies the [[name of the toolchain|Toolchain names]] being configured.
 
+Example:
+
+    toolchain:     cpp/generic
+
 ## arches (optional)
 
-This node contains a list of [[Architecture-triplets|architecture triplets]].
+This node contains a list of [[architecture triplets|Architecture-triplets]] to build the target for.
+
+Example:
+
+    arches:
+        - global
+        - i386-linux-gnu
 
 ## flags (optional)
 
-This node contains a list of [[Build-flags|build flags]] which apply to all configurations.
+This node contains a list of [[build flags|Build-flags]] which apply to all configurations.
 
 ## configurations (optional)
 
-This node contains a 
+This node contains one or more children 
 
 # Target Block
