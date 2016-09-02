@@ -23,6 +23,9 @@ Design goals/features:
 
 # Links to stuff
 
+TODO: organize this somehow
+
 * [[System components]]
+* [[Toolchain names]]
 * [[Architecture triplets]]
 * [[Build script syntax]]
