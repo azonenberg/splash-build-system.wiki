@@ -7,9 +7,9 @@ The basic syntax for toolchains is "lang/toolchain/version" where:
 
 # C++
 
-* cpp/generic: Use any available compiler. Currently synonymous with "cpp/gnu" as no other toolchains are supported.
-* cpp/clang: Unimplemented; LLVM Clang compiler
-* cpp/gnu: GNU C++
+* c++/generic: Use any available compiler. Currently synonymous with "cpp/gnu" as no other toolchains are supported.
+* c++/clang: Unimplemented; LLVM Clang compiler
+* c++/gnu: GNU C++
 
 # Other languages
 
