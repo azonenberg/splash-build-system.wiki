@@ -30,7 +30,7 @@ This node specifies the [[name of the toolchain|Toolchain names]] being configur
 
 Example:
 
-    toolchain:     cpp/generic
+    toolchain:     c++/generic
 
 ## arches (optional)
 
