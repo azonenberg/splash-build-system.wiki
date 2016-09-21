@@ -8,9 +8,11 @@ Once TLS is deployed, client certificates may be used to identify individual nod
 
 # Developer Client (splash)
 
+Main page: [[client]]
+
 The Splash client is the primary user interface for developers to interface with the system. It sends commands to splashctl and displays the results. It must be able to reach the splashctl server, but does not need network access to any other part of the system.
 
-Implementation status: Nonexistent
+Implementation status: Initial skeleton added 2016-09-20, not yet usable for much.
 
 # Developer Service (splashdev)
 
@@ -28,7 +30,7 @@ splashctl's function is to maintain a directed acyclic graph in memory that has 
 
 The scheduler then sends the jobs to build nodes. Build nodes do not need to have identical configurations; the scheduler ensures that build nodes only get jobs which can be compiled using tools and libraries available to them.
 
-Implementation status: Accepts connections from clients and keeps track of working copy state and available toolchains. Currently working on parsing build.yml files so that the actual build graph can be created.
+Implementation status: Accepts connections from clients and keeps track of working copy state and available toolchains. Parses build.yml files, scans source files for dependencies, and creates the dependency graph. Cannot actually dispatch build commands yet.
 
 # Build Server (splashbuild)
 
@@ -38,7 +40,7 @@ During startup, the build server searches the local filesystem and identifies co
 
 The build server accepts build commands from splashctl, executes them, then returns the command's output file, stdout, and sterr (plus log files if any) to the server.
 
-Implementation status: Initial toolchain reporting is working, cannot actually build anything yet
+Implementation status: Initial toolchain reporting and dependency scanning are working, cannot actually build anything yet
 
 # Example dataflow
 
