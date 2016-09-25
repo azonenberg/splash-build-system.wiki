@@ -18,6 +18,17 @@ Initializes the current directory as a Splash working copy connecting to the spe
 
     $ splash init localhost
     Initializing working copy at ./tests/MultiArch
+
+## list-arches
+
+Usage: `splash list-arches`
+
+Print a list of all configurations defined for any target or config.
+
+    $ splash list-arches
+    i386-linux-gnu
+    x86_64-linux-gnu
+
 ## list-configs
 
 Usage: `splash list-configs`
