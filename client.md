@@ -21,9 +21,9 @@ Initializes the current directory as a Splash working copy connecting to the spe
 
 ## list-arches
 
-Usage: `splash list-arches`
+Usage: `splash list-arches [target]`
 
-Print a list of all configurations defined for any target or config.
+Print a list of all configurations defined for the specified target. If no target is specified, print all configurations which have at least one target defined.
 
     $ splash list-arches
     i386-linux-gnu
