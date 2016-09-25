@@ -17,7 +17,7 @@ Usage: `splash init CONTROL_SERVER [PORT]`
 Initializes the current directory as a Splash working copy connecting to the specified control server and port. If the port number is not specified, it defaults to 49000.
 
     $ splash init localhost
-    Initializing working copy at /home/azonenberg/splash-build-system/tests/MultiArch
+    Initializing working copy at ./tests/MultiArch
 
 ## list-targets
 
