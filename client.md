@@ -78,41 +78,41 @@ Usage: `splash list-toolchains`
 Lists all toolchains provided by an active build client, including the supported languages/architectures, which nodes they are provided by, and which toolchain names they provide.
 
     $ splash list-toolchains
-    Hash            Languages       Name                      Architectures             Nodes                         
-    -------------------------------------------------------------------------------------------------------------------------
-    ...de3ac0c1e    Verilog         verilog/generic           artix7-xc7a100t           4eab0d83-e454-4bed-b9b1-5819dda6c926
-                                    verilog/ise               artix7-xc7a200t                                         
-                                    verilog/ise/14            coolrunner2-xc2c128                                     
-                                    verilog/ise/14.7          coolrunner2-xc2c256                                     
-                                    verilog/ise/14.7.0        coolrunner2-xc2c32a                                     
-                                                              coolrunner2-xc2c64a                                     
-                                                              kintex7-xc7k160t                                        
-                                                              kintex7-xc7k70t                                         
-                                                              spartan3a-xc3s200a                                      
-                                                              spartan3a-xc3s50a                                       
-                                                              spartan6-xc6slx16                                       
-                                                              spartan6-xc6slx25                                       
-                                                              spartan6-xc6slx25t                                      
-                                                              spartan6-xc6slx4                                        
-                                                              spartan6-xc6slx45                                       
-                                                              spartan6-xc6slx45t                                      
-                                                              spartan6-xc6slx75                                       
-                                                              spartan6-xc6slx75t                                      
-                                                              spartan6-xc6slx9                                        
-                                                              zynq7-xc7z010                                           
-                                                              zynq7-xc7z020                                           
-                                                              zynq7-xc7z030                                           
-    -------------------------------------------------------------------------------------------------------------------------
-    ...910854f88    C               c/generic                 mips-elf                  4eab0d83-e454-4bed-b9b1-5819dda6c926
-                                    c/gnu                                                                             
-                                    c/gnu/4                                                                           
-                                    c/gnu/4.9                                                                         
-                                    c/gnu/4.9.2                                                                       
-    -------------------------------------------------------------------------------------------------------------------------
-    ...f990afeeb    Verilog         verilog/vivado/2014       artix7-xc7a100t           4eab0d83-e454-4bed-b9b1-5819dda6c926
-                                    verilog/vivado/2014.4     artix7-xc7a200t                                         
-                                    verilog/vivado/2014.4.0   kintex7-xc7k160t                                        
-                                                              kintex7-xc7k70t                                         
-                                                              zynq7-xc7z010                                           
-                                                              zynq7-xc7z020                                           
-                                                              zynq7-xc7z030                                           
+    Version              Hash            Languages       Name                      Architectures             Nodes                         
+    ------------------------------------------------------------------------------------------------------------------------
+    Xilinx ISE 14.7      ...de3ac0c1e    Verilog         verilog/generic           artix7-xc7a100t           83365e91-adaa-4d12-bb51-5735b414b1fc
+                                                         verilog/ise               artix7-xc7a200t                                         
+                                                         verilog/ise/14            coolrunner2-xc2c128                                     
+                                                         verilog/ise/14.7          coolrunner2-xc2c256                                     
+                                                         verilog/ise/14.7.0        coolrunner2-xc2c32a                                     
+                                                                                   coolrunner2-xc2c64a                                     
+                                                                                   kintex7-xc7k160t                                        
+                                                                                   kintex7-xc7k70t                                         
+                                                                                   spartan3a-xc3s200a                                      
+                                                                                   spartan3a-xc3s50a                                       
+                                                                                   spartan6-xc6slx16                                       
+                                                                                   spartan6-xc6slx25                                       
+                                                                                   spartan6-xc6slx25t                                      
+                                                                                   spartan6-xc6slx4                                        
+                                                                                   spartan6-xc6slx45                                       
+                                                                                   spartan6-xc6slx45t                                      
+                                                                                   spartan6-xc6slx75                                       
+                                                                                   spartan6-xc6slx75t                                      
+                                                                                   spartan6-xc6slx9                                        
+                                                                                   zynq7-xc7z010                                           
+                                                                                   zynq7-xc7z020                                           
+                                                                                   zynq7-xc7z030                                           
+    ------------------------------------------------------------------------------------------------------------------------
+    GNU C 4.9.2          ...910854f88    C               c/generic                 mips-elf                  83365e91-adaa-4d12-bb51-5735b414b1fc
+                                                         c/gnu                                                                             
+                                                         c/gnu/4                                                                           
+                                                         c/gnu/4.9                                                                         
+                                                         c/gnu/4.9.2                                                                       
+    ------------------------------------------------------------------------------------------------------------------------
+    Xilinx Vivado 2014.4 ...f990afeeb    Verilog         verilog/vivado/2014       artix7-xc7a100t           83365e91-adaa-4d12-bb51-5735b414b1fc
+                                                         verilog/vivado/2014.4     artix7-xc7a200t                                         
+                                                         verilog/vivado/2014.4.0   kintex7-xc7k160t                                        
+                                                                                   kintex7-xc7k70t                                         
+                                                                                   zynq7-xc7z010                                           
+                                                                                   zynq7-xc7z020                                           
+                                                                                   zynq7-xc7z030                                           
