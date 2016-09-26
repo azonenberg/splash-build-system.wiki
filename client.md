@@ -29,6 +29,18 @@ Print a list of all configurations defined for the specified target. If no targe
     i386-linux-gnu
     x86_64-linux-gnu
 
+## list-clients
+
+Usage: `splash list-clients`
+
+Print a list of all clients currently connected to the server.
+
+    $ splash list-clients
+    Type            Hostname             UUID                          
+    splashdev       skipjack             3d94aecb-9c82-480c-aaa9-9768d52695f2
+    splash          skipjack             3d94aecb-9c82-480c-aaa9-9768d52695f2
+    splashbuild     skipjack             7d01bdc4-c437-4401-a1b6-e68a99ca579c
+
 ## list-configs
 
 Usage: `splash list-configs`
