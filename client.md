@@ -10,6 +10,12 @@ Usage: `splash build TARGET [args]`
 
 Builds the specified list of targets. Unimplemented.
 
+## dump-graph
+
+Usage: `splash dump-graph`
+
+Prints the entire dependency graph for the current working copy to stdout in graphviz format. The `--nobanner` option is typically used so that the output can be directly passed to `dot`.
+
 ## init
 
 Usage: `splash init CONTROL_SERVER [PORT]`
