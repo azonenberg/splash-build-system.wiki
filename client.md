@@ -6,9 +6,14 @@ TODO: write this
 
 ## build
 
-Usage: `splash build TARGET [args]`
+Usage: `splash build [args]`
 
-Builds the specified list of targets. Unimplemented.
+Builds the specified list of targets.
+
+Arguments:
+* `--arch ARCH`: Only build targets for the specified architecture
+* `--config CONFIG`: Only build targets for the specified configuration
+* `target name`: Only buildd targets with the specified name
 
 ## dump-graph
 
