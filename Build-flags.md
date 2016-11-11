@@ -13,23 +13,52 @@ Any given flag will apply at one or more of the following points in a build:
 * Bitstream or firmware image creation
 
 Flags are divided into groups based on what they configure:
-* Warnings
-* Errors
-* Optimization
-* Debug
 * Analysis
+* Debug
 * Dialect
+* Errors
+* Libraries
+* Optimization
 * Output
+* Warnings
 
-# Warning flags
+# Analysis flags
 
-## warning/max
+# Debug flags
+
+## debug/gdb
 
 Applies at: software compilation
 
-Enables all warning messages for the specified toolchain.
+Generate debug information for GDB.
+
+# Dialect flags
+
+## dialect/c++11
+
+Applies at: software compilation
+
+Compile using the C++ 11 standard.
 
 # Error flags
+
+# Library flags
+
+## library/optional/&lt;NAME&gt;
+
+Applies at: software compilation, software linking
+
+Searches for, and attempts to link to, the library called NAME.lib (on Windows) or libNAME.so/libNAME.a (on POSIX).
+
+If the library was found, the global symbol HAVE_LIB_&lt;NAME$gt; is defined at compile time. If NAME contains characters which are not valid in a C identifier, such as '-' or '.', they are replaced with underscores.
+
+## library/required/&lt;NAME&gt;
+
+Applies at: software linking
+
+Searches for, and attempts to link to, the library called NAME.lib (on Windows) or libNAME.so/libNAME.a (on POSIX).
+
+If the library is not found, the build fails.
 
 # Optimization flags
 
@@ -45,24 +74,6 @@ Applies at: software compilation
 
 Optimize for performance.
 
-# Debug flags
-
-## debug/gdb
-
-Applies at: software compilation
-
-Generate debug information for GDB.
-
-# Analysis flags
-
-# Dialect flags
-
-## dialect/c++11
-
-Applies at: software compilation
-
-Compile using the C++ 11 standard.
-
 # Output flags
 
 ## output/reloc
@@ -76,3 +87,11 @@ Generate relocatable code (without use of absolute addresses)
 Applies at: software linking
 
 Produce a shared library instead of an executable.
+
+# Warning flags
+
+## warning/max
+
+Applies at: software compilation
+
+Enables all warning messages for the specified toolchain.
