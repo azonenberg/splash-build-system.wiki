@@ -19,8 +19,15 @@ Flags are divided into groups based on what they configure:
 * Debug
 * Analysis
 * Dialect
+* Output
 
 # Warning flags
+
+## warning/max
+
+Applies at: software compilation
+
+Enables all warning messages for the specified toolchain.
 
 # Error flags
 
@@ -40,6 +47,12 @@ Optimize for performance.
 
 # Debug flags
 
+## debug/gdb
+
+Applies at: software compilation
+
+Generate debug information for GDB.
+
 # Analysis flags
 
 # Dialect flags
@@ -49,3 +62,17 @@ Optimize for performance.
 Applies at: software compilation
 
 Compile using the C++ 11 standard.
+
+# Output flags
+
+## output/reloc
+
+Applies at: software compilation, software linking
+
+Generate relocatable code (without use of absolute addresses)
+
+## output/shared
+
+Applies at: software linking
+
+Produce a shared library instead of an executable.
