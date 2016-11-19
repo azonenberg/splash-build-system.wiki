@@ -22,13 +22,17 @@ A constant table contains one or more blocks, each corresponding to an enumerate
 Example:
 
     opcodes:
-        width: 8 # Width of the enum, in bits.
-                 # May be rounded up to power of 2
-                 # in non-HDL languages.
-                 # Defaults to 32 if unspecified
-        base: hex # Base of the numbers used in the list.
-                  # Must be dec, hex, or bin.
-                  # Defaults to dec if unspecified.
+
+        # Width of the enum, in bits.
+        # May be rounded up to power of 2 in non-HDL languages.
+        # Defaults to 32 if unspecified
+        width: 8
+
+        # Base of the numbers used in the list.
+        # Must be dec, hex, or bin.
+        # Defaults to dec if unspecified.
+        base: hex 
+
         values:
           OP_ADD: 42
           OP_SUB: 69
