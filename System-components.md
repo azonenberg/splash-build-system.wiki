@@ -6,7 +6,7 @@ All communications between nodes are performed using Google Protocol Buffers. Th
 
 Once TLS is deployed, client certificates may be used to identify individual nodes to the server, although shared-secret authentication will be supported for smaller deployments or localhost applications.
 
-# Developer Client (splash)
+# Developer Client (spmake, formerly splash)
 
 Main page: [[client]]
 
